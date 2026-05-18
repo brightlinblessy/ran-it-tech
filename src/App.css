@@ -1,0 +1,252 @@
+*, *::before, *::after {
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-font-smoothing: antialiased;
+
+  /* Purple + slight pink outer glow */
+  background:
+    radial-gradient(circle at left center, rgba(234, 24, 234, 0.35) 0%, transparent 25%),
+    #7c3aed;
+}
+
+/* ─────────────────────────────────────────
+   PAGE WRAPPER — dark center panel on purple bg
+───────────────────────────────────────── */
+.page {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(ellipse 75% 85% at 75% 35%, #5b1fa0 0%, #2d0d5e 35%, #12101e 60%),
+    #12101e;
+
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+
+  width: 90vw;
+  height: 80vh; /* reduced height slightly */
+  max-width: 1450px;
+  margin: 20px auto;
+
+  border-radius: 28px;
+  overflow: hidden;
+
+  box-shadow:
+    0 10px 40px rgba(0,0,0,0.35),
+    0 0 30px rgba(124,58,237,0.25);
+}
+/* ─────────────────────────────────────────
+   NAVBAR
+───────────────────────────────────────── */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 40px;
+  flex-shrink: 0;
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 160px;
+}
+.brand-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+
+/* Pill */
+.nav-pill {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 999px;
+  padding: 6px 10px;
+  gap: 2px;
+  backdrop-filter: blur(10px);
+}
+.nav-link {
+  text-decoration: none;
+  color: rgba(255,255,255,0.75);
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 6px 18px;
+  border-radius: 999px;
+  transition: background 0.18s, color 0.18s;
+  white-space: nowrap;
+}
+.nav-link:hover { color: #fff; background: rgba(255,255,255,0.12); }
+.nav-link.active { color: #fff; background: rgba(255,255,255,0.15); }
+
+.contact-btn {
+  min-width: 108px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.32);
+  color: #fff;
+  padding: 9px 22px;
+  border-radius: 7px;
+  font-size: 13.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.contact-btn:hover { background: rgba(255,255,255,0.16); }
+
+/* ─────────────────────────────────────────
+   HERO
+───────────────────────────────────────── */
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 52px 40px 48px;
+  gap: 20px;
+  flex: 1;
+}
+
+.hero-left {
+  flex: 0 0 52%;
+  max-width: 52%;
+  padding-right: 16px;
+}
+
+/* Orange-red title — matching the screenshot */
+.hero-title {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ff4400;
+  margin-bottom: 20px;
+  letter-spacing: -0.2px;
+}
+
+.hero-body {
+  font-size: 14px;
+  line-height: 1.78;
+  color: rgba(255,255,255,0.6);
+  margin-bottom: 32px;
+  max-width: 420px;
+}
+
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #a855f7 0%, #7c3aed 100%);
+  border: none;
+  color: #fff;
+  padding: 13px 28px;
+  border-radius: 999px;
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 18px rgba(124,58,237,0.5);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(124,58,237,0.7);
+}
+
+/* RIGHT column */
+.hero-right {
+  flex: 0 0 48%;
+  max-width: 48%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Silver card */
+.logo-card {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(150deg, #efefef 0%, #d4d4d4 100%);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow:
+    0 20px 50px rgba(0,0,0,0.5),
+    0 0 0 1px rgba(255,255,255,0.05);
+}
+
+.logo-img {
+  width: 78%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* ─────────────────────────────────────────
+   DIVIDER
+───────────────────────────────────────── */
+.divider {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin: 0 40px;
+}
+
+/* ─────────────────────────────────────────
+   SERVICES
+───────────────────────────────────────── */
+.services {
+  display: flex;
+  padding: 34px 40px 46px;
+  gap: 0;
+}
+
+.svc {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding-right: 28px;
+}
+.svc:last-child { padding-right: 0; }
+
+.svc-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.svc-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 7px;
+}
+
+.svc-desc {
+  font-size: 12.5px;
+  line-height: 1.68;
+  color: rgba(255,255,255,0.5);
+}
+
+/* ─────────────────────────────────────────
+   RESPONSIVE
+───────────────────────────────────────── */
+@media (max-width: 820px) {
+  .navbar { padding: 14px 20px; }
+  .nav-pill { display: none; }
+  .hero { flex-direction: column; padding: 36px 20px 40px; }
+  .hero-left, .hero-right { flex: unset; max-width: 100%; }
+  .hero-left { padding-right: 0; }
+  .hero-title { font-size: 28px; }
+  .hero-body { max-width: 100%; }
+  .hero-right { width: 100%; }
+  .logo-card { width: 100%; height: 220px; }
+  .divider { margin: 0 20px; }
+  .services { flex-direction: column; padding: 28px 20px 36px; gap: 24px; }
+  .svc { padding-right: 0; }
+}
